@@ -1,0 +1,8 @@
+= Messages
+
+== Message types
+
+- 0 - message from/to user
+- 1 - user connected to chat
+- 2 - list of connected users
+- 3 - user disconnected from chat
